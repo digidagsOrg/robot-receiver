@@ -15,6 +15,7 @@ radio.onReceivedNumber(function (receivedNumber) {
         kitronik_simple_servo.setServoAngle(kitronik_simple_servo.ServoChoice.servo3, 90)
     }
 })
+basic.showIcon(IconNames.SmallHeart)
 kitronik_simple_servo.setServoAngle(kitronik_simple_servo.ServoChoice.servo1, 90)
 kitronik_simple_servo.setServoAngle(kitronik_simple_servo.ServoChoice.servo2, 90)
 radio.setGroup(1)
